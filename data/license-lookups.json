@@ -1,0 +1,1690 @@
+[
+ {
+  "state": "AK",
+  "profession": "counseling",
+  "board_name": "Board of Professional Counselors (Alaska CBPL)",
+  "lookup_url": "https://www.commerce.alaska.gov/cbp/main/Search/Professional",
+  "credential_titles": "Licensed Professional Counselor; licensed associate counselor",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "AK",
+  "profession": "mft",
+  "board_name": "Board of Marital and Family Therapy (Alaska CBPL)",
+  "lookup_url": "https://www.commerce.alaska.gov/cbp/main/Search/Professional",
+  "credential_titles": "Licensed Marital and Family Therapist; Marital and Family Therapy Associate",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "AK",
+  "profession": "psychology",
+  "board_name": "Board of Psychologist and Psychological Associate Examiners (Alaska CBPL)",
+  "lookup_url": "https://www.commerce.alaska.gov/cbp/main/Search/Professional",
+  "credential_titles": "Psychologist; Psychological Associate",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "AK",
+  "profession": "social_work",
+  "board_name": "Board of Social Work Examiners (Alaska CBPL)",
+  "lookup_url": "https://www.commerce.alaska.gov/cbp/main/Search/Professional",
+  "credential_titles": "Licensed Clinical Social Worker; Master Social Worker; Baccalaureate Social Worker",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "AL",
+  "profession": "counseling",
+  "board_name": "Alabama Board of Examiners in Counseling",
+  "lookup_url": "https://abec-search.kalmservices.net/",
+  "credential_titles": "LPC; ALC (Associate Licensed Counselor); LPC-S (supervisor)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "AL",
+  "profession": "mft",
+  "board_name": "Alabama Board of Examiners in Marriage and Family Therapy",
+  "lookup_url": "https://mft.alabama.gov/search.aspx",
+  "credential_titles": "LMFT (Licensed Marriage and Family Therapist); Licensed Marriage and Family Therapy Associate (Ala. Admin. Code 536-X-2-.02 and 536-X-2-.05)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "AL",
+  "profession": "psychology",
+  "board_name": "Alabama Board of Examiners in Psychology",
+  "lookup_url": "https://apps.psychology.alabama.gov/public/licensee.aspx",
+  "credential_titles": "Licensed Psychologist; Psychological Technician",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "AL",
+  "profession": "social_work",
+  "board_name": "Alabama Board of Social Work Examiners",
+  "lookup_url": "https://apps.socialwork.alabama.gov/shared/search.aspx",
+  "credential_titles": "LICSW; LMSW; LBSW (titles not listed on homepage; standard Alabama tiers, not confirmed on board page)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "AR",
+  "profession": "counseling",
+  "board_name": "Arkansas Board of Examiners in Counseling (counselors and marriage and family therapists)",
+  "lookup_url": "https://abecmft.portalus.thentiacloud.net/webs/portal/register/",
+  "credential_titles": "LPC; LAC",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "AR",
+  "profession": "mft",
+  "board_name": "Arkansas Board of Examiners in Counseling (counselors and marriage and family therapists)",
+  "lookup_url": "https://abecmft.portalus.thentiacloud.net/webs/portal/register/",
+  "credential_titles": "LMFT; LAMFT",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "AR",
+  "profession": "psychology",
+  "board_name": "Arkansas Psychology Board",
+  "lookup_url": "https://search.statesolutions.us/?A=APB&AID=RS&GUID=00293FDC7F754619A356AF20C2E4EDF9",
+  "credential_titles": "Licensed Psychologist; Psychological Examiner (LPE); Psychological Examiner Independent (LPE-I)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "AR",
+  "profession": "social_work",
+  "board_name": "Arkansas Social Work Licensing Board",
+  "lookup_url": "https://healthy.arkansas.gov/boards-commissions/boards/social-work-licensing-board/social-work-licensing-board-roster-search/",
+  "credential_titles": "LCSW (Licensed Certified Social Worker); LMSW; LSW; PLMSW",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "AZ",
+  "profession": "counseling",
+  "board_name": "Arizona Board of Behavioral Health Examiners (composite: counseling, MFT, social work, substance use)",
+  "lookup_url": "https://bbhe.az.gov/directory-and-verifications-search",
+  "credential_titles": "LPC; LAC",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "AZ",
+  "profession": "mft",
+  "board_name": "Arizona Board of Behavioral Health Examiners (composite: counseling, MFT, social work, substance use)",
+  "lookup_url": "https://bbhe.az.gov/directory-and-verifications-search",
+  "credential_titles": "LMFT; LAMFT",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "AZ",
+  "profession": "psychology",
+  "board_name": "Arizona Board of Psychologist Examiners",
+  "lookup_url": "https://psychboard.az.gov/directory-search",
+  "credential_titles": "Licensed Psychologist",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "AZ",
+  "profession": "social_work",
+  "board_name": "Arizona Board of Behavioral Health Examiners (composite: counseling, MFT, social work, substance use)",
+  "lookup_url": "https://bbhe.az.gov/directory-and-verifications-search",
+  "credential_titles": "LCSW; LMSW; LBSW",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "CA",
+  "profession": "counseling",
+  "board_name": "California Board of Behavioral Sciences (LMFT, LCSW, LPCC, LEP)",
+  "lookup_url": "https://search.dca.ca.gov/",
+  "credential_titles": "LPCC; APCC (associate)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "CA",
+  "profession": "mft",
+  "board_name": "California Board of Behavioral Sciences (LMFT, LCSW, LPCC, LEP)",
+  "lookup_url": "https://search.dca.ca.gov/",
+  "credential_titles": "LMFT; AMFT (associate)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "CA",
+  "profession": "psychology",
+  "board_name": "California Board of Psychology",
+  "lookup_url": "https://search.dca.ca.gov/",
+  "credential_titles": "Licensed Psychologist; Registered Psychological Associate",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "CA",
+  "profession": "social_work",
+  "board_name": "California Board of Behavioral Sciences (LMFT, LCSW, LPCC, LEP)",
+  "lookup_url": "https://search.dca.ca.gov/",
+  "credential_titles": "LCSW; ASW (associate)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "CO",
+  "profession": "counseling",
+  "board_name": "Colorado State Board of Licensed Professional Counselor Examiners",
+  "lookup_url": "https://apps2.colorado.gov/dora/licensing/Lookup/LicenseLookup.aspx",
+  "credential_titles": "LPC",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "CO",
+  "profession": "mft",
+  "board_name": "Colorado State Board of Marriage and Family Therapist Examiners",
+  "lookup_url": "https://apps2.colorado.gov/dora/licensing/Lookup/LicenseLookup.aspx",
+  "credential_titles": "LMFT",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "CO",
+  "profession": "psychology",
+  "board_name": "Colorado State Board of Psychologist Examiners",
+  "lookup_url": "https://apps2.colorado.gov/dora/licensing/Lookup/LicenseLookup.aspx",
+  "credential_titles": "Licensed Psychologist",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "CO",
+  "profession": "social_work",
+  "board_name": "Colorado State Board of Social Work Examiners",
+  "lookup_url": "https://apps2.colorado.gov/dora/licensing/Lookup/LicenseLookup.aspx",
+  "credential_titles": "LCSW; Licensed Social Worker (LSW); Clinical Social Work Candidate",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "CT",
+  "profession": "counseling",
+  "board_name": "Connecticut Department of Public Health, Professional Counselor Licensure",
+  "lookup_url": "https://www.elicense.ct.gov/Lookup/LicenseLookup.aspx",
+  "credential_titles": "Professional Counselor (LPC)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "CT",
+  "profession": "mft",
+  "board_name": "Connecticut Department of Public Health, Marital and Family Therapist Licensure",
+  "lookup_url": "https://www.elicense.ct.gov/Lookup/LicenseLookup.aspx",
+  "credential_titles": "Marital and Family Therapist (LMFT)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "CT",
+  "profession": "psychology",
+  "board_name": "Connecticut Department of Public Health, Psychologist Licensure (Board of Examiners of Psychologists)",
+  "lookup_url": "https://www.elicense.ct.gov/Lookup/LicenseLookup.aspx",
+  "credential_titles": "Psychologist",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "CT",
+  "profession": "social_work",
+  "board_name": "Connecticut Department of Public Health, Social Work Licensure",
+  "lookup_url": "https://www.elicense.ct.gov/Lookup/LicenseLookup.aspx",
+  "credential_titles": "Licensed Clinical Social Worker; Master's Level Social Worker",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "DC",
+  "profession": "counseling",
+  "board_name": "DC Board of Professional Counseling",
+  "lookup_url": "https://dohenterprise.my.site.com/ver/s/",
+  "credential_titles": "LPC; LGPC",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "DC",
+  "profession": "mft",
+  "board_name": "DC Board of Marriage and Family Therapy",
+  "lookup_url": "https://dohenterprise.my.site.com/ver/s/",
+  "credential_titles": "Marriage and family therapist license (exact titles not listed on the board page)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "DC",
+  "profession": "psychology",
+  "board_name": "DC Board of Psychology",
+  "lookup_url": "https://dohenterprise.my.site.com/ver/s/",
+  "credential_titles": "Psychologist; Psychology Associate",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "DC",
+  "profession": "social_work",
+  "board_name": "DC Board of Social Work",
+  "lookup_url": "https://dohenterprise.my.site.com/ver/s/",
+  "credential_titles": "LICSW; LISW; LGSW; LSWA",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "DE",
+  "profession": "counseling",
+  "board_name": "Delaware Board of Mental Health and Chemical Dependency Professionals (counselors and MFTs)",
+  "lookup_url": "https://delpros.delaware.gov/OH_VerifyLicense",
+  "credential_titles": "LPCMH; LACMH",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "DE",
+  "profession": "mft",
+  "board_name": "Delaware Board of Mental Health and Chemical Dependency Professionals (counselors and MFTs)",
+  "lookup_url": "https://delpros.delaware.gov/OH_VerifyLicense",
+  "credential_titles": "LMFT; LAMFT",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "DE",
+  "profession": "psychology",
+  "board_name": "Delaware Board of Examiners of Psychologists",
+  "lookup_url": "https://delpros.delaware.gov/OH_VerifyLicense",
+  "credential_titles": "Psychologist; Psychological Assistant",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "DE",
+  "profession": "social_work",
+  "board_name": "Delaware Board of Social Work Examiners",
+  "lookup_url": "https://delpros.delaware.gov/OH_VerifyLicense",
+  "credential_titles": "Licensed Clinical Social Worker; Licensed Masters Social Worker",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "FL",
+  "profession": "counseling",
+  "board_name": "Florida Board of Clinical Social Work, Marriage & Family Therapy and Mental Health Counseling (one board for all three professions, Florida Department of Health)",
+  "lookup_url": "https://mqa-internet.doh.state.fl.us/MQASearchServices/HealthCareProviders",
+  "credential_titles": "Licensed Mental Health Counselor (LMHC); Registered Mental Health Counselor Intern",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "FL",
+  "profession": "mft",
+  "board_name": "Florida Board of Clinical Social Work, Marriage & Family Therapy and Mental Health Counseling (one board for all three professions, Florida Department of Health)",
+  "lookup_url": "https://mqa-internet.doh.state.fl.us/MQASearchServices/HealthCareProviders",
+  "credential_titles": "Licensed Marriage and Family Therapist (LMFT); Registered Marriage and Family Therapy Intern",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "FL",
+  "profession": "psychology",
+  "board_name": "Florida Board of Psychology (Florida Department of Health)",
+  "lookup_url": "https://mqa-internet.doh.state.fl.us/MQASearchServices/HealthCareProviders",
+  "credential_titles": "Psychologist; Limited License Psychologist",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "FL",
+  "profession": "social_work",
+  "board_name": "Florida Board of Clinical Social Work, Marriage & Family Therapy and Mental Health Counseling (one board for all three professions, Florida Department of Health)",
+  "lookup_url": "https://mqa-internet.doh.state.fl.us/MQASearchServices/HealthCareProviders",
+  "credential_titles": "Licensed Clinical Social Worker (LCSW); Registered Clinical Social Worker Intern",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "GA",
+  "profession": "counseling",
+  "board_name": "Board of Professional Counselors, Social Workers, and Marriage & Family Therapists (one composite board, Georgia Secretary of State Professional Licensing Boards Division)",
+  "lookup_url": "https://goals.sos.ga.gov/GASOSOneStop/s/licensee-search",
+  "credential_titles": "Licensed Professional Counselor (LPC); Associate Professional Counselor (APC)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "GA",
+  "profession": "mft",
+  "board_name": "Board of Professional Counselors, Social Workers, and Marriage & Family Therapists (one composite board, Georgia Secretary of State Professional Licensing Boards Division)",
+  "lookup_url": "https://goals.sos.ga.gov/GASOSOneStop/s/licensee-search",
+  "credential_titles": "Licensed Marriage and Family Therapist (LMFT); Associate Marriage and Family Therapist (AMFT)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "GA",
+  "profession": "psychology",
+  "board_name": "The Georgia State Board of Examiners of Psychologists (Georgia Secretary of State)",
+  "lookup_url": "https://goals.sos.ga.gov/GASOSOneStop/s/licensee-search",
+  "credential_titles": "Psychologist; Volunteer Psychologist",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "GA",
+  "profession": "social_work",
+  "board_name": "Board of Professional Counselors, Social Workers, and Marriage & Family Therapists (one composite board, Georgia Secretary of State Professional Licensing Boards Division)",
+  "lookup_url": "https://goals.sos.ga.gov/GASOSOneStop/s/licensee-search",
+  "credential_titles": "Licensed Clinical Social Worker (LCSW); Licensed Master Social Worker (LMSW)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "HI",
+  "profession": "counseling",
+  "board_name": "Mental Health Counselor Licensing Program (Hawaii DCCA PVL; no board, program administered by the division)",
+  "lookup_url": "https://mypvl.dcca.hawaii.gov/public-license-search/",
+  "credential_titles": "Mental Health Counselor; Associate Mental Health Counselor",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "HI",
+  "profession": "mft",
+  "board_name": "Marriage And Family Therapist Program (Hawaii DCCA PVL; no board, program administered by the division)",
+  "lookup_url": "https://mypvl.dcca.hawaii.gov/public-license-search/",
+  "credential_titles": "Marriage and Family Therapist; Associate Marriage and Family Therapist",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "HI",
+  "profession": "psychology",
+  "board_name": "Board of Psychology (Hawaii DCCA Professional and Vocational Licensing Division)",
+  "lookup_url": "https://mypvl.dcca.hawaii.gov/public-license-search/",
+  "credential_titles": "Psychologist; Associate Psychologist",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "HI",
+  "profession": "social_work",
+  "board_name": "Social Worker Program (Hawaii DCCA PVL; no board, program administered by the division)",
+  "lookup_url": "https://mypvl.dcca.hawaii.gov/public-license-search/",
+  "credential_titles": "Licensed Clinical Social Worker (LCSW); Licensed Social Worker (LSW); Licensed Bachelor Social Worker (LBSW)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "IA",
+  "profession": "counseling",
+  "board_name": "Board of Behavioral Health Professionals (Iowa Department of Inspections, Appeals, and Licensing; one board for psychology, mental health counseling, MFT and social work, replacing the former Board of Behavioral Science, Board of Psychology and Board of Social Work)",
+  "lookup_url": "https://amanda-portal.idph.state.ia.us/ibpl/portal/#/dashboards/index",
+  "credential_titles": "Licensed Mental Health Counselor (permanent and temporary)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "IA",
+  "profession": "mft",
+  "board_name": "Board of Behavioral Health Professionals (Iowa Department of Inspections, Appeals, and Licensing; one board for psychology, mental health counseling, MFT and social work, replacing the former Board of Behavioral Science, Board of Psychology and Board of Social Work)",
+  "lookup_url": "https://amanda-portal.idph.state.ia.us/ibpl/portal/#/dashboards/index",
+  "credential_titles": "Licensed Marital and Family Therapist (permanent and temporary)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "IA",
+  "profession": "psychology",
+  "board_name": "Board of Behavioral Health Professionals (Iowa Department of Inspections, Appeals, and Licensing; one board for psychology, mental health counseling, MFT and social work, replacing the former Board of Behavioral Science, Board of Psychology and Board of Social Work)",
+  "lookup_url": "https://amanda-portal.idph.state.ia.us/ibpl/portal/#/dashboards/index",
+  "credential_titles": "Psychologist; Provisional Psychologist; Psychologist Health Service Provider Certification",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "IA",
+  "profession": "social_work",
+  "board_name": "Board of Behavioral Health Professionals (Iowa Department of Inspections, Appeals, and Licensing; one board for psychology, mental health counseling, MFT and social work, replacing the former Board of Behavioral Science, Board of Psychology and Board of Social Work)",
+  "lookup_url": "https://amanda-portal.idph.state.ia.us/ibpl/portal/#/dashboards/index",
+  "credential_titles": "Licensed Independent Social Worker (LISW); Licensed Master Social Worker (LMSW); Licensed Bachelor Social Worker (LBSW)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "ID",
+  "profession": "counseling",
+  "board_name": "Board of Professional Counselors and Marriage and Family Therapists (Idaho DOPL; one board for both)",
+  "lookup_url": "https://edopl.idaho.gov/OnlineServices/?link=PubSearch",
+  "credential_titles": "Licensed Professional Counselor (LPC); Licensed Clinical Professional Counselor (LCPC)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "ID",
+  "profession": "mft",
+  "board_name": "Board of Professional Counselors and Marriage and Family Therapists (Idaho DOPL; one board for both)",
+  "lookup_url": "https://edopl.idaho.gov/OnlineServices/?link=PubSearch",
+  "credential_titles": "Licensed Marriage and Family Therapist (LMFT); Licensed Associate Marriage and Family Therapist (LAMFT)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "ID",
+  "profession": "psychology",
+  "board_name": "Board of Psychologist Examiners (Idaho DOPL)",
+  "lookup_url": "https://edopl.idaho.gov/OnlineServices/?link=PubSearch",
+  "credential_titles": "Psychologist; Prescribing Psychologist; Service Extender Permit",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "ID",
+  "profession": "social_work",
+  "board_name": "Board of Social Work Examiners (Idaho DOPL)",
+  "lookup_url": "https://edopl.idaho.gov/OnlineServices/?link=PubSearch",
+  "credential_titles": "Licensed Clinical Social Worker (LCSW); Licensed Masters Social Worker (LMSW); Licensed Social Worker (LSW)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "IL",
+  "profession": "counseling",
+  "board_name": "Illinois Department of Financial and Professional Regulation (IDFPR), Professional Counselor",
+  "lookup_url": "https://online-dfpr.micropact.com/lookup/licenselookup.aspx",
+  "credential_titles": "Licensed Professional Counselor (LPC); Licensed Clinical Professional Counselor (LCPC)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "IL",
+  "profession": "mft",
+  "board_name": "Illinois Department of Financial and Professional Regulation (IDFPR), Marriage & Family Therapist",
+  "lookup_url": "https://online-dfpr.micropact.com/lookup/licenselookup.aspx",
+  "credential_titles": "Licensed Marriage & Family Therapist (LMFT); Associate Licensed Marriage & Family Therapist",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "IL",
+  "profession": "psychology",
+  "board_name": "Illinois Department of Financial and Professional Regulation (IDFPR), Clinical Psychology",
+  "lookup_url": "https://online-dfpr.micropact.com/lookup/licenselookup.aspx",
+  "credential_titles": "Licensed Clinical Psychologist; Prescribing Psychologist",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "IL",
+  "profession": "social_work",
+  "board_name": "Illinois Department of Financial and Professional Regulation (IDFPR), Social Work",
+  "lookup_url": "https://online-dfpr.micropact.com/lookup/licenselookup.aspx",
+  "credential_titles": "Licensed Clinical Social Worker (LCSW); Licensed Social Worker (LSW)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "IN",
+  "profession": "counseling",
+  "board_name": "Behavioral Health and Human Services Licensing Board (Indiana Professional Licensing Agency; one board for counselors, MFTs, social workers and addiction counselors)",
+  "lookup_url": "https://mylicense.in.gov/EVerification/Search.aspx",
+  "credential_titles": "Licensed Mental Health Counselor (LMHC); Mental Health Counselor Associate (LMHCA)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "IN",
+  "profession": "mft",
+  "board_name": "Behavioral Health and Human Services Licensing Board (Indiana Professional Licensing Agency; one board for counselors, MFTs, social workers and addiction counselors)",
+  "lookup_url": "https://mylicense.in.gov/EVerification/Search.aspx",
+  "credential_titles": "Licensed Marriage and Family Therapist (LMFT); Marriage and Family Therapist Associate (LMFTA)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "IN",
+  "profession": "psychology",
+  "board_name": "Indiana State Psychology Board (Indiana Professional Licensing Agency)",
+  "lookup_url": "https://mylicense.in.gov/EVerification/Search.aspx",
+  "credential_titles": "Psychologist; Endorsement as Health Service Provider in Psychology (HSPP)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "IN",
+  "profession": "social_work",
+  "board_name": "Behavioral Health and Human Services Licensing Board (Indiana Professional Licensing Agency; one board for counselors, MFTs, social workers and addiction counselors)",
+  "lookup_url": "https://mylicense.in.gov/EVerification/Search.aspx",
+  "credential_titles": "Licensed Clinical Social Worker (LCSW); Licensed Social Worker (LSW); Licensed Bachelor Social Worker (LBSW)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "KS",
+  "profession": "counseling",
+  "board_name": "Behavioral Sciences Regulatory Board (KS BSRB; one board for psychologists, counselors, MFTs, social workers, addiction counselors and behavior analysts)",
+  "lookup_url": "https://licensing.ks.gov/Verification_BSRB/Search.aspx",
+  "credential_titles": "Licensed Professional Counselor (LPC); Licensed Clinical Professional Counselor (LCPC)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "KS",
+  "profession": "mft",
+  "board_name": "Behavioral Sciences Regulatory Board (KS BSRB; one board for psychologists, counselors, MFTs, social workers, addiction counselors and behavior analysts)",
+  "lookup_url": "https://licensing.ks.gov/Verification_BSRB/Search.aspx",
+  "credential_titles": "Licensed Marriage and Family Therapist (LMFT); Licensed Clinical Marriage and Family Therapist (LCMFT)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "KS",
+  "profession": "psychology",
+  "board_name": "Behavioral Sciences Regulatory Board (KS BSRB; one board for psychologists, counselors, MFTs, social workers, addiction counselors and behavior analysts)",
+  "lookup_url": "https://licensing.ks.gov/Verification_BSRB/Search.aspx",
+  "credential_titles": "Licensed Psychologist (LP); Licensed Masters Level Psychologist (LMLP); Licensed Clinical Psychotherapist (LCP)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "KS",
+  "profession": "social_work",
+  "board_name": "Behavioral Sciences Regulatory Board (KS BSRB; one board for psychologists, counselors, MFTs, social workers, addiction counselors and behavior analysts)",
+  "lookup_url": "https://licensing.ks.gov/Verification_BSRB/Search.aspx",
+  "credential_titles": "Licensed Specialist Clinical Social Worker (LSCSW); Licensed Master Social Worker (LMSW); Licensed Baccalaureate Social Worker (LBSW); LASW",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "KY",
+  "profession": "counseling",
+  "board_name": "Kentucky Board of Licensed Professional Counselors",
+  "lookup_url": "https://oop.ky.gov/lic_search.aspx",
+  "credential_titles": "LPCC (Licensed Professional Clinical Counselor); LPCA (Licensed Professional Counselor Associate)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "KY",
+  "profession": "mft",
+  "board_name": "Kentucky Board of Licensure for Marriage and Family Therapists",
+  "lookup_url": "https://oop.ky.gov/lic_search.aspx",
+  "credential_titles": "Licensed Marriage and Family Therapist (LMFT); associate title not confirmed on pages read",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "KY",
+  "profession": "psychology",
+  "board_name": "Kentucky Board of Examiners of Psychology",
+  "lookup_url": "https://oop.ky.gov/lic_search.aspx",
+  "credential_titles": "Licensed Psychologist; Licensed Psychological Associate; Licensed Psychological Practitioner (application forms on psy.ky.gov)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "KY",
+  "profession": "social_work",
+  "board_name": "Kentucky Board of Social Work",
+  "lookup_url": "https://secure.kentucky.gov/formservices/BSW/LicenseVerification/search",
+  "credential_titles": "LCSW; CSW (Certified Social Worker); LSW",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "LA",
+  "profession": "counseling",
+  "board_name": "LPC Board of Examiners (Louisiana Licensed Professional Counselors Board of Examiners; licenses both LPCs and LMFTs)",
+  "lookup_url": "https://www.lpcboard.org/licensee-search",
+  "credential_titles": "LPC; PLPC (Provisional LPC); LPC-S (Supervisor)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "LA",
+  "profession": "mft",
+  "board_name": "LPC Board of Examiners (Louisiana Licensed Professional Counselors Board of Examiners; licenses both LPCs and LMFTs)",
+  "lookup_url": "https://www.lpcboard.org/licensee-search",
+  "credential_titles": "LMFT; PLMFT (Provisional LMFT); LMFT-S; LMFT-SC",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "LA",
+  "profession": "psychology",
+  "board_name": "Louisiana State Board of Examiners of Psychologists",
+  "lookup_url": "https://www.lsbepportal.com/licensee-search",
+  "credential_titles": "Licensed Psychologist; Licensed Specialist in School Psychology",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "LA",
+  "profession": "social_work",
+  "board_name": "Louisiana State Board of Social Work Examiners",
+  "lookup_url": "https://www.labswe.org/licensee-search",
+  "credential_titles": "LCSW; LCSW-BACS; LMSW; CSW; RSW",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "MA",
+  "profession": "counseling",
+  "board_name": "Board of Registration of Allied Mental Health and Human Services Professions (covers mental health counseling, MFT, rehabilitation counseling, educational psychology, behavior analysis)",
+  "lookup_url": "https://checkahealthlicense.mass.gov/",
+  "credential_titles": "LMHC (Licensed Mental Health Counselor); LSMHC (new supervised license, per mass.gov news 31 Jul 2026 surfaced in search); LRC",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "MA",
+  "profession": "mft",
+  "board_name": "Board of Registration of Allied Mental Health and Human Services Professions (covers mental health counseling, MFT, rehabilitation counseling, educational psychology, behavior analysis)",
+  "lookup_url": "https://checkahealthlicense.mass.gov/",
+  "credential_titles": "LMFT (Licensed Marriage and Family Therapist)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "MA",
+  "profession": "psychology",
+  "board_name": "Board of Registration of Psychologists",
+  "lookup_url": "https://checkahealthlicense.mass.gov/",
+  "credential_titles": "Licensed Psychologist",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "MA",
+  "profession": "social_work",
+  "board_name": "Board of Registration of Social Workers",
+  "lookup_url": "https://checkahealthlicense.mass.gov/",
+  "credential_titles": "LICSW; LCSW (Licensed Certified Social Worker); LSW; LSWA (per 258 CMR as surfaced in search, not read on board page)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "MD",
+  "profession": "counseling",
+  "board_name": "Board of Professional Counselors and Therapists (covers LCPC, LCMFT, alcohol and drug, art therapy)",
+  "lookup_url": "https://mdbnc.health.maryland.gov/pctverification/default.aspx",
+  "credential_titles": "LCPC (Licensed Clinical Professional Counselor)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "MD",
+  "profession": "mft",
+  "board_name": "Board of Professional Counselors and Therapists (covers LCPC, LCMFT, alcohol and drug, art therapy)",
+  "lookup_url": "https://mdbnc.health.maryland.gov/pctverification/default.aspx",
+  "credential_titles": "LCMFT (Licensed Clinical Marriage and Family Therapist); LGMFT (Licensed Graduate Marriage and Family Therapist)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "MD",
+  "profession": "psychology",
+  "board_name": "Maryland Board of Examiners of Psychologists",
+  "lookup_url": "https://mdbnc.health.maryland.gov/psychverification/default.aspx",
+  "credential_titles": "Licensed Psychologist; Psychology Associate (registration, separate \"Psychology Associates\" search)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "MD",
+  "profession": "social_work",
+  "board_name": "Board of Social Work Examiners",
+  "lookup_url": "https://mdbnc.health.maryland.gov/BSWEPortal/verify",
+  "credential_titles": "LCSW-C; LMSW; LBSW",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "ME",
+  "profession": "counseling",
+  "board_name": "Board of Counseling Professionals Licensure (Maine OPOR; covers counselors and MFTs)",
+  "lookup_url": "https://www.pfr.maine.gov/almsonline/almsquery/SearchIndividual.aspx",
+  "credential_titles": "LCPC (Clinical Professional Counselor); LPC; Conditional Clinical Professional Counselor; Conditional Professional Counselor",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "ME",
+  "profession": "mft",
+  "board_name": "Board of Counseling Professionals Licensure (Maine OPOR; covers counselors and MFTs)",
+  "lookup_url": "https://www.pfr.maine.gov/almsonline/almsquery/SearchIndividual.aspx",
+  "credential_titles": "Marriage and Family Therapist (MF); Conditional Marriage and Family Therapist (XM)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "ME",
+  "profession": "psychology",
+  "board_name": "Board of Examiners of Psychologists (Maine Office of Professional and Occupational Regulation)",
+  "lookup_url": "https://www.pfr.maine.gov/almsonline/almsquery/SearchIndividual.aspx",
+  "credential_titles": "Psychologist; Conditional Psychologist; Psychological Examiner; Conditional Psychological Examiner",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "ME",
+  "profession": "social_work",
+  "board_name": "State Board of Social Worker Licensure (Maine OPOR)",
+  "lookup_url": "https://www.pfr.maine.gov/almsonline/almsquery/SearchIndividual.aspx",
+  "credential_titles": "Licensed Clinical Social Worker (LC); Licensed Master Social Worker (LM); Licensed Social Worker (LS); Conditional Clinical (MC)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "MI",
+  "profession": "counseling",
+  "board_name": "Michigan Board of Counseling (LARA Bureau of Professional Licensing)",
+  "lookup_url": "https://aca-prod.accela.com/MILARA/GeneralProperty/PropertyLookUp.aspx?isLicensee=Y&TabName=APO",
+  "credential_titles": "Licensed Professional Counselor; Limited Licensed Counselor",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "MI",
+  "profession": "mft",
+  "board_name": "Michigan Board of Marriage and Family Therapy (LARA Bureau of Professional Licensing)",
+  "lookup_url": "https://aca-prod.accela.com/MILARA/GeneralProperty/PropertyLookUp.aspx?isLicensee=Y&TabName=APO",
+  "credential_titles": "Marriage and Family Therapist; Marriage and Family Therapist Educational Limited",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "MI",
+  "profession": "psychology",
+  "board_name": "Michigan Board of Psychology (LARA Bureau of Professional Licensing)",
+  "lookup_url": "https://aca-prod.accela.com/MILARA/GeneralProperty/PropertyLookUp.aspx?isLicensee=Y&TabName=APO",
+  "credential_titles": "Psychologist; Masters Limited Psychologist; Psychologist - Doctoral Educational Limited",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "MI",
+  "profession": "social_work",
+  "board_name": "Michigan Board of Social Work (LARA Bureau of Professional Licensing)",
+  "lookup_url": "https://aca-prod.accela.com/MILARA/GeneralProperty/PropertyLookUp.aspx?isLicensee=Y&TabName=APO",
+  "credential_titles": "Masters Social Worker (clinical or macro); Masters Social Worker Limited; Bachelors Social Worker; Social Service Technician",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "MN",
+  "profession": "counseling",
+  "board_name": "Minnesota Board of Behavioral Health and Therapy",
+  "lookup_url": "https://bht.hlb.state.mn.us/#/onlineEntitySearch",
+  "credential_titles": "LPCC; LPC (board also licenses LADC)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "MN",
+  "profession": "mft",
+  "board_name": "Minnesota Board of Marriage and Family Therapy",
+  "lookup_url": "https://mft.hlb.state.mn.us/#/services/onlineLicenseSearch",
+  "credential_titles": "LMFT; LAMFT (Licensed Associate Marriage and Family Therapist)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "MN",
+  "profession": "psychology",
+  "board_name": "Minnesota Board of Psychology",
+  "lookup_url": "https://mnitservices.my.site.com/license/",
+  "credential_titles": "Licensed Psychologist (LP); Licensed Behavior Analyst (LBA)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "MN",
+  "profession": "social_work",
+  "board_name": "Minnesota Board of Social Work",
+  "lookup_url": "https://soc.hlb.state.mn.us/#/services/onlineLicenseSearch",
+  "credential_titles": "LICSW; LISW; LGSW; LSW",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "MO",
+  "profession": "counseling",
+  "board_name": "Committee for Professional Counselors (Missouri Division of Professional Registration)",
+  "lookup_url": "https://mopro.mo.gov/license/s/license-search",
+  "credential_titles": "LPC (Licensed Professional Counselor)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "MO",
+  "profession": "mft",
+  "board_name": "State Committee of Marital & Family Therapists (Missouri Division of Professional Registration)",
+  "lookup_url": "https://mopro.mo.gov/license/s/license-search",
+  "credential_titles": "Licensed Marital and Family Therapist",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "MO",
+  "profession": "psychology",
+  "board_name": "State Committee of Psychologists (Missouri Division of Professional Registration)",
+  "lookup_url": "https://mopro.mo.gov/license/s/license-search",
+  "credential_titles": "Licensed Psychologist",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "MO",
+  "profession": "social_work",
+  "board_name": "Committee for Social Workers (Missouri Division of Professional Registration)",
+  "lookup_url": "https://mopro.mo.gov/license/s/license-search",
+  "credential_titles": "LCSW, LMSW, LAMSW, LBSW",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "MS",
+  "profession": "counseling",
+  "board_name": "Mississippi State Board of Examiners for Licensed Professional Counselors",
+  "lookup_url": "https://www.lpc.ms.gov/secure/licensesearch.asp",
+  "credential_titles": "LPC; P-LPC (Provisional LPC); LPC-S (Board Qualified Supervisor)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "MS",
+  "profession": "mft",
+  "board_name": "Mississippi Board of Examiners for Social Workers and Marriage and Family Therapists",
+  "lookup_url": "https://www.swmft.webapps.ms.gov/publicview/publicindsearch.aspx",
+  "credential_titles": "Licensed Marriage & Family Therapist; Licensed Marriage & Family Therapy Associate",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "MS",
+  "profession": "psychology",
+  "board_name": "Mississippi Board of Psychology",
+  "lookup_url": "https://www.msbop.ms.gov/secure/licensesearch.asp",
+  "credential_titles": "Licensed Psychologist",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "MS",
+  "profession": "social_work",
+  "board_name": "Mississippi Board of Examiners for Social Workers and Marriage and Family Therapists",
+  "lookup_url": "https://www.swmft.webapps.ms.gov/publicview/publicindsearch.aspx",
+  "credential_titles": "Licensed Certified Social Worker (LCSW); Licensed Master Social Worker (LMSW); Licensed Social Worker (LSW)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "MT",
+  "profession": "counseling",
+  "board_name": "Montana Board of Behavioral Health (composite: counselors, MFTs, social workers)",
+  "lookup_url": "https://ebizws.mt.gov/PUBLICPORTAL/searchform?mylist=licenses",
+  "credential_titles": "LCPC (Licensed Clinical Professional Counselor)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "MT",
+  "profession": "mft",
+  "board_name": "Montana Board of Behavioral Health (composite: counselors, MFTs, social workers)",
+  "lookup_url": "https://ebizws.mt.gov/PUBLICPORTAL/searchform?mylist=licenses",
+  "credential_titles": "LMFT (Licensed Marriage and Family Therapist)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "MT",
+  "profession": "psychology",
+  "board_name": "Montana Board of Psychologists (Department of Labor & Industry)",
+  "lookup_url": "https://ebizws.mt.gov/PUBLICPORTAL/searchform?mylist=licenses",
+  "credential_titles": "Licensed Psychologist",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "MT",
+  "profession": "social_work",
+  "board_name": "Montana Board of Behavioral Health (composite: counselors, MFTs, social workers)",
+  "lookup_url": "https://ebizws.mt.gov/PUBLICPORTAL/searchform?mylist=licenses",
+  "credential_titles": "LCSW (Licensed Clinical Social Worker)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "NC",
+  "profession": "counseling",
+  "board_name": "North Carolina Board of Licensed Clinical Mental Health Counselors",
+  "lookup_url": "https://portal.ncblcmhc.org/verification/search.aspx",
+  "credential_titles": "LCMHC; LCMHC Associate (LCMHCA); LCMHC Supervisor (LCMHCS); Qualified Supervisor",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "NC",
+  "profession": "mft",
+  "board_name": "North Carolina Marriage and Family Therapy Licensure Board",
+  "lookup_url": "https://ncmftlb.learningbuilder.com/Public/MemberSearch/Verification",
+  "credential_titles": "LMFT; LMFTA (associate)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "NC",
+  "profession": "psychology",
+  "board_name": "North Carolina Psychology Board",
+  "lookup_url": "https://app.ncpsychologyboard.org/resources/#/license-verification",
+  "credential_titles": "Licensed Psychologist; Licensed Psychological Associate; Provisionally Licensed Psychologist; HSP-P / HSP-PA (Health Services Provider certification)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "NC",
+  "profession": "social_work",
+  "board_name": "North Carolina Social Work Certification and Licensure Board",
+  "lookup_url": "https://ncswb.igovsolution.net/online/Lookups/Individual_Lookup.aspx",
+  "credential_titles": "LCSW; LCSWA (associate); CMSW; CSW; CSWM",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "ND",
+  "profession": "counseling",
+  "board_name": "North Dakota Board of Counselor Examiners",
+  "lookup_url": "https://www.ndbce.org/PDFs/counselor-list.pdf",
+  "credential_titles": "LAPC; LPC; LPCC (Licensed Professional Clinical Counselor); Certified Supervisor",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "ND",
+  "profession": "mft",
+  "board_name": "North Dakota Marriage and Family Therapy Licensure Board (NDMFTLB)",
+  "lookup_url": "https://ndmftlb.org/licensed-therapists-2023/",
+  "credential_titles": "LMFT; LAMFT (Licensed Associate Marriage and Family Therapist); Board-Approved Supervisor",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "ND",
+  "profession": "psychology",
+  "board_name": "ND State Board of Psychologist Examiners",
+  "lookup_url": "https://www.ndsbpe.org/verify/index.asp",
+  "credential_titles": "Licensed Psychologist (board also registers applied behavior analysts)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "ND",
+  "profession": "social_work",
+  "board_name": "North Dakota Board of Social Work Examiners",
+  "lookup_url": "https://www.ndbswe.com/verify/search.asp",
+  "credential_titles": "LBSW; LMSW; LCSW",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "NE",
+  "profession": "counseling",
+  "board_name": "Board of Mental Health Practice (Nebraska DHHS Licensure Unit; composite: mental health practice and social work)",
+  "lookup_url": "https://www.nebraska.gov/LISSearch/search.cgi",
+  "credential_titles": "LIMHP, LMHP, PLMHP; Professional Counselor certification (per search-indexed DHHS documents)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "NE",
+  "profession": "mft",
+  "board_name": "Board of Mental Health Practice (Nebraska DHHS Licensure Unit; composite: mental health practice and social work)",
+  "lookup_url": "https://www.nebraska.gov/LISSearch/search.cgi",
+  "credential_titles": "LIMHP, LMHP; Marriage and Family Therapist certification (per search-indexed DHHS documents)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "NE",
+  "profession": "psychology",
+  "board_name": "Board of Psychology (Nebraska DHHS Licensure Unit)",
+  "lookup_url": "https://www.nebraska.gov/LISSearch/search.cgi",
+  "credential_titles": "Licensed Psychologist, Special Licensed Psychologist, Provisional Licensed Psychologist (per search-indexed DHHS psychology page)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "NE",
+  "profession": "social_work",
+  "board_name": "Board of Mental Health Practice (Nebraska DHHS Licensure Unit; composite: mental health practice and social work)",
+  "lookup_url": "https://www.nebraska.gov/LISSearch/search.cgi",
+  "credential_titles": "LIMHP, LMHP; Master Social Worker certification (per search-indexed DHHS documents)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "NH",
+  "profession": "counseling",
+  "board_name": "New Hampshire Board of Mental Health Practice (OPLC; composite: clinical mental health counselors, MFTs, clinical social workers, pastoral psychotherapists)",
+  "lookup_url": "https://forms.nh.gov/licenseverification/",
+  "credential_titles": "LCMHC (Licensed Clinical Mental Health Counselor)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "NH",
+  "profession": "mft",
+  "board_name": "New Hampshire Board of Mental Health Practice (OPLC; composite: clinical mental health counselors, MFTs, clinical social workers, pastoral psychotherapists)",
+  "lookup_url": "https://forms.nh.gov/licenseverification/",
+  "credential_titles": "LMFT (Licensed Marriage and Family Therapist)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "NH",
+  "profession": "psychology",
+  "board_name": "New Hampshire Board of Psychologists (Office of Professional Licensure and Certification)",
+  "lookup_url": "https://forms.nh.gov/licenseverification/",
+  "credential_titles": "Licensed Psychologist",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "NH",
+  "profession": "social_work",
+  "board_name": "New Hampshire Board of Mental Health Practice (OPLC; composite: clinical mental health counselors, MFTs, clinical social workers, pastoral psychotherapists)",
+  "lookup_url": "https://forms.nh.gov/licenseverification/",
+  "credential_titles": "LICSW (Licensed Independent Clinical Social Worker)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "NJ",
+  "profession": "counseling",
+  "board_name": "Professional Counselor Examiners Committee (NJ Division of Consumer Affairs; committee name from njconsumeraffairs.gov/pc, not readable)",
+  "lookup_url": "https://newjersey.mylicense.com/verification/",
+  "credential_titles": "Professional Counselor (LPC), Associate Counselor (LAC), Professional Counselor by Compact",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "NJ",
+  "profession": "mft",
+  "board_name": "State Board of Marriage and Family Therapy Examiners (NJ Division of Consumer Affairs)",
+  "lookup_url": "https://newjersey.mylicense.com/verification/",
+  "credential_titles": "Marriage and Family Therapist, Associate Marriage and Family Therapist",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "NJ",
+  "profession": "psychology",
+  "board_name": "State Board of Psychological Examiners (NJ Division of Consumer Affairs)",
+  "lookup_url": "https://newjersey.mylicense.com/verification/",
+  "credential_titles": "Practicing Psychologist",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "NJ",
+  "profession": "social_work",
+  "board_name": "State Board of Social Work Examiners (NJ Division of Consumer Affairs)",
+  "lookup_url": "https://newjersey.mylicense.com/verification/",
+  "credential_titles": "LCSW (Lic. Clinical Social Worker), LSW (Licensed Social Worker), CSW (Certified Social Worker)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "NM",
+  "profession": "counseling",
+  "board_name": "New Mexico Counseling and Therapy Practice Board (RLD; composite: counselors, MFTs, art therapists, alcohol and drug counselors)",
+  "lookup_url": "https://nmrldlpi.my.site.com/bcd/s/public-search-license-division",
+  "credential_titles": "LPCC (Licensed Professional Clinical Counselor), LMHC (Licensed Mental Health Counselor)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "NM",
+  "profession": "mft",
+  "board_name": "New Mexico Counseling and Therapy Practice Board (RLD; composite: counselors, MFTs, art therapists, alcohol and drug counselors)",
+  "lookup_url": "https://nmrldlpi.my.site.com/bcd/s/public-search-license-division",
+  "credential_titles": "LMFT (Licensed Marriage and Family Therapist), LAMFT (Licensed Associate Marriage and Family Therapist)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "NM",
+  "profession": "psychology",
+  "board_name": "New Mexico Board of Psychologist Examiners (Regulation and Licensing Department, Boards and Commissions Division)",
+  "lookup_url": "https://nmrldlpi.my.site.com/bcd/s/public-search-license-division",
+  "credential_titles": "Psychologist, Psychologist Associate, Prescribing Psychologist, Conditional Prescribing Psychologist",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "NM",
+  "profession": "social_work",
+  "board_name": "New Mexico Board of Social Work Examiners (RLD)",
+  "lookup_url": "https://nmrldlpi.my.site.com/bcd/s/public-search-license-division",
+  "credential_titles": "LISW (Licensed Independent Social Worker), LMSW, LBSW",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "NV",
+  "profession": "counseling",
+  "board_name": "Nevada Board of Examiners for Marriage and Family Therapists & Clinical Professional Counselors (one board for MFT and CPC)",
+  "lookup_url": "https://nvboe.certemy.com/public-registry/00b35480-36a9-4898-a052-c13871cce91e",
+  "credential_titles": "CPC (Clinical Professional Counselor), CPC Intern",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "NV",
+  "profession": "mft",
+  "board_name": "Nevada Board of Examiners for Marriage and Family Therapists & Clinical Professional Counselors (one board for MFT and CPC)",
+  "lookup_url": "https://nvboe.certemy.com/public-registry/00b35480-36a9-4898-a052-c13871cce91e",
+  "credential_titles": "Licensed Marriage and Family Therapist, MFT Intern",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "NV",
+  "profession": "psychology",
+  "board_name": "State of Nevada Board of Psychological Examiners",
+  "lookup_url": "https://directory.nvpsychboard.org/",
+  "credential_titles": "Licensed Psychologist, Psychological Assistant, Psychological Intern, Psychological Trainee",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "NV",
+  "profession": "social_work",
+  "board_name": "Nevada Board of Examiners for Social Workers",
+  "lookup_url": "https://services.socwork.nv.gov/verify/index.asp",
+  "credential_titles": "LCSW (Licensed Clinical Social Worker), LISW (Licensed Independent Social Worker), LSW (Licensed Social Worker)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "NY",
+  "profession": "counseling",
+  "board_name": "New York State Education Department, Office of the Professions (State Board for Mental Health Practitioners; also covers MFTs)",
+  "lookup_url": "https://eservices.nysed.gov/professions/verification-search",
+  "credential_titles": "LMHC (Licensed Mental Health Counselor)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "NY",
+  "profession": "mft",
+  "board_name": "New York State Education Department, Office of the Professions (State Board for Mental Health Practitioners; also covers counselors)",
+  "lookup_url": "https://eservices.nysed.gov/professions/verification-search",
+  "credential_titles": "LMFT (Licensed Marriage and Family Therapist)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "NY",
+  "profession": "psychology",
+  "board_name": "New York State Education Department, Office of the Professions (State Board for Psychology)",
+  "lookup_url": "https://eservices.nysed.gov/professions/verification-search",
+  "credential_titles": "Licensed Psychologist",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "NY",
+  "profession": "social_work",
+  "board_name": "New York State Education Department, Office of the Professions (State Board for Social Work)",
+  "lookup_url": "https://eservices.nysed.gov/professions/verification-search",
+  "credential_titles": "LCSW (Licensed Clinical Social Worker), LMSW (Licensed Master Social Worker)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "OH",
+  "profession": "counseling",
+  "board_name": "Ohio Counselor, Social Worker and Marriage and Family Therapist Board (CSWMFT), composite board",
+  "lookup_url": "https://elicense.ohio.gov/oh_verifylicense",
+  "credential_titles": "LPC; LPCC",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "OH",
+  "profession": "mft",
+  "board_name": "Ohio Counselor, Social Worker and Marriage and Family Therapist Board (CSWMFT), composite board",
+  "lookup_url": "https://elicense.ohio.gov/oh_verifylicense",
+  "credential_titles": "MFT; IMFT (Ohio titles carry no \"L\")",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "OH",
+  "profession": "psychology",
+  "board_name": "State of Ohio Board of Psychology",
+  "lookup_url": "https://elicense.ohio.gov/oh_verifylicense",
+  "credential_titles": "Licensed Psychologist (board also licenses school psychologists for private practice; not confirmed on fetched page)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "OH",
+  "profession": "social_work",
+  "board_name": "Ohio Counselor, Social Worker and Marriage and Family Therapist Board (CSWMFT), composite board",
+  "lookup_url": "https://elicense.ohio.gov/oh_verifylicense",
+  "credential_titles": "LSW; LISW",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "OK",
+  "profession": "counseling",
+  "board_name": "Oklahoma State Board of Behavioral Health Licensure (composite: LPC, LMFT, LBP)",
+  "lookup_url": "https://obbhl.us.thentiacloud.net/webs/obbhl/register/#",
+  "credential_titles": "LPC (plus LBP on same board)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "OK",
+  "profession": "mft",
+  "board_name": "Oklahoma State Board of Behavioral Health Licensure (composite: LPC, LMFT, LBP)",
+  "lookup_url": "https://obbhl.us.thentiacloud.net/webs/obbhl/register/#",
+  "credential_titles": "LMFT (Licensed Marital and Family Therapist)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "OK",
+  "profession": "psychology",
+  "board_name": "Oklahoma State Board of Examiners of Psychologists (OSBEP)",
+  "lookup_url": "https://pay.apps.ok.gov/OSBEP/_app/search/index.php",
+  "credential_titles": "Licensed Psychologist (board also licenses Behavior Analysts)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "OK",
+  "profession": "social_work",
+  "board_name": "Oklahoma State Board of Licensed Social Workers (OSBLSW)",
+  "lookup_url": "https://osblsw.portalus.thentiacloud.net/webs/portal/register/#/",
+  "credential_titles": "LCSW; LSW; LSW-ADM (from board FAQ page)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "OR",
+  "profession": "counseling",
+  "board_name": "Oregon Board of Licensed Professional Counselors and Therapists (OBLPCT)",
+  "lookup_url": "https://oblpct.us.thentiacloud.net/webs/oblpct/register/#",
+  "credential_titles": "LPC; registered associates",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "OR",
+  "profession": "mft",
+  "board_name": "Oregon Board of Licensed Professional Counselors and Therapists (OBLPCT)",
+  "lookup_url": "https://oblpct.us.thentiacloud.net/webs/oblpct/register/#",
+  "credential_titles": "LMFT; registered associates",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "OR",
+  "profession": "psychology",
+  "board_name": "Oregon Board of Psychology",
+  "lookup_url": "https://obop.us.thentiacloud.net/webs/obop/register/#",
+  "credential_titles": "Psychologist; Psychologist Resident (residency listed on board site)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "OR",
+  "profession": "social_work",
+  "board_name": "Oregon Board of Licensed Social Workers (BLSW)",
+  "lookup_url": "https://blsw.us.thentiacloud.net/webs/blsw/register/#",
+  "credential_titles": "LCSW; CSWA (Clinical Social Work Associate); LMSW; LBSW (only CSWA shown on fetched homepage)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "PA",
+  "profession": "counseling",
+  "board_name": "Pennsylvania State Board of Social Workers, Marriage and Family Therapists and Professional Counselors (composite board)",
+  "lookup_url": "https://www.pals.pa.gov/#!/page/search",
+  "credential_titles": "Licensed Professional Counselor (LPC); Licensed Associate Professional Counselor",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "PA",
+  "profession": "mft",
+  "board_name": "Pennsylvania State Board of Social Workers, Marriage and Family Therapists and Professional Counselors (composite board)",
+  "lookup_url": "https://www.pals.pa.gov/#!/page/search",
+  "credential_titles": "Licensed Marriage and Family Therapist (LMFT)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "PA",
+  "profession": "psychology",
+  "board_name": "Pennsylvania State Board of Psychology",
+  "lookup_url": "https://www.pals.pa.gov/#!/page/search",
+  "credential_titles": "Licensed Psychologist",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "PA",
+  "profession": "social_work",
+  "board_name": "Pennsylvania State Board of Social Workers, Marriage and Family Therapists and Professional Counselors (composite board)",
+  "lookup_url": "https://www.pals.pa.gov/#!/page/search",
+  "credential_titles": "Licensed Clinical Social Worker (LCSW); Licensed Social Worker; Licensed Bachelor Social Worker",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "RI",
+  "profession": "counseling",
+  "board_name": "Rhode Island Department of Health (RIDOH), Board of Mental Health Counselors and Marriage and Family Therapists (portal profession \"Marriage & Fam. Ther./Mental\")",
+  "lookup_url": "https://healthri.mylicense.com/verification/Search.aspx",
+  "credential_titles": "Mental Health Counselor; Mental Health Counselor Associate",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "RI",
+  "profession": "mft",
+  "board_name": "Rhode Island Department of Health (RIDOH), Board of Mental Health Counselors and Marriage and Family Therapists (portal profession \"Marriage & Fam. Ther./Mental\")",
+  "lookup_url": "https://healthri.mylicense.com/verification/Search.aspx",
+  "credential_titles": "Marriage and Family Therapist; Marriage & Family Therapist Associate",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "RI",
+  "profession": "psychology",
+  "board_name": "Rhode Island Department of Health (RIDOH), Board of Psychology (portal profession \"Psychology\")",
+  "lookup_url": "https://healthri.mylicense.com/verification/Search.aspx",
+  "credential_titles": "Psychologist; Psychologist Trainee; Emergency Temp Psychologist",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "RI",
+  "profession": "social_work",
+  "board_name": "Rhode Island Department of Health (RIDOH), Board of Social Work (portal profession \"Social Work\")",
+  "lookup_url": "https://healthri.mylicense.com/verification/Search.aspx",
+  "credential_titles": "Independent Clinical Social Worker (LICSW); Clinical Social Worker (LCSW)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "SC",
+  "profession": "counseling",
+  "board_name": "South Carolina Board of Examiners for Licensure of Professional Counselors, Marriage and Family Therapists, Addiction Counselors and Psycho-Educational Specialists (SC LLR, composite board)",
+  "lookup_url": "https://verify.llronline.com/LicLookup/Counselors/Counselors.aspx?div=18",
+  "credential_titles": "LPC; LPC Associate; LPC Supervisor (board also licenses LPES and LAC)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "SC",
+  "profession": "mft",
+  "board_name": "South Carolina Board of Examiners for Licensure of Professional Counselors, Marriage and Family Therapists, Addiction Counselors and Psycho-Educational Specialists (SC LLR, composite board)",
+  "lookup_url": "https://verify.llronline.com/LicLookup/Counselors/Counselors.aspx?div=18",
+  "credential_titles": "LMFT; LMFT Associate; LMFT Supervisor",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "SC",
+  "profession": "psychology",
+  "board_name": "South Carolina Board of Examiners in Psychology (SC LLR)",
+  "lookup_url": "https://verify.llronline.com/LicLookup/Psyc/Psyc.aspx?div=37",
+  "credential_titles": "Licensed Psychologist",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "SC",
+  "profession": "social_work",
+  "board_name": "South Carolina Board of Social Work Examiners (SC LLR)",
+  "lookup_url": "https://verify.llronline.com/LicLookup/SW/SW.aspx?div=41",
+  "credential_titles": "LBSW; LMSW; LISW",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "SD",
+  "profession": "counseling",
+  "board_name": "South Dakota Board of Examiners for Counselors and Marriage and Family Therapists",
+  "lookup_url": "https://www.sdboardofcounselors.org/verify/",
+  "credential_titles": "LPC; LPC-MH",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "SD",
+  "profession": "mft",
+  "board_name": "South Dakota Board of Examiners for Counselors and Marriage and Family Therapists",
+  "lookup_url": "https://www.sdboardofcounselors.org/verify/",
+  "credential_titles": "LMFT",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "SD",
+  "profession": "psychology",
+  "board_name": "South Dakota Board of Examiners of Psychologists",
+  "lookup_url": "https://www.sdboards.org/dss/psych/verify/",
+  "credential_titles": "Psychologist",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "SD",
+  "profession": "social_work",
+  "board_name": "South Dakota Board of Social Work Examiners",
+  "lookup_url": "https://www.sdboards.org/dss/socialwork/verify/",
+  "credential_titles": "Certified Social Worker in Private or Independent Practice (clinical tier); Certified Social Worker; Social Worker; Social Work Associate",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "TN",
+  "profession": "counseling",
+  "board_name": "Tennessee Board for Licensed Professional Counselors, Licensed Marital and Family Therapists, and Licensed Clinical Pastoral Therapists",
+  "lookup_url": "https://internet.health.tn.gov/Licensure/",
+  "credential_titles": "LPC; LPC with Mental Health Service Provider designation (LPC/MHSP); temporary LPC/MHSP",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "TN",
+  "profession": "mft",
+  "board_name": "Tennessee Board for Licensed Professional Counselors, Licensed Marital and Family Therapists, and Licensed Clinical Pastoral Therapists",
+  "lookup_url": "https://internet.health.tn.gov/Licensure/",
+  "credential_titles": "Licensed Marital and Family Therapist (LMFT); temporary/associate MFT",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "TN",
+  "profession": "psychology",
+  "board_name": "Tennessee Board of Examiners of Psychology (Department of Health)",
+  "lookup_url": "https://internet.health.tn.gov/Licensure/",
+  "credential_titles": "Psychologist (HSP designation); Senior Psychological Examiner; Psychological Examiner; Certified Psychological Assistant; Certified Psychological Testing Technician",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "TN",
+  "profession": "social_work",
+  "board_name": "Tennessee Board of Social Workers (Department of Health)",
+  "lookup_url": "https://internet.health.tn.gov/Licensure/",
+  "credential_titles": "LCSW; LAPSW (Licensed Advanced Practice Social Worker); LMSW; LBSW",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "TX",
+  "profession": "counseling",
+  "board_name": "Texas State Board of Examiners of Professional Counselors (Texas Behavioral Health Executive Council)",
+  "lookup_url": "https://vo.licensing.hpc.texas.gov/datamart/selSearchType.do",
+  "credential_titles": "LPC; LPC Associate",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "TX",
+  "profession": "mft",
+  "board_name": "Texas State Board of Examiners of Marriage and Family Therapists (Texas Behavioral Health Executive Council)",
+  "lookup_url": "https://vo.licensing.hpc.texas.gov/datamart/selSearchType.do",
+  "credential_titles": "LMFT; LMFT Associate",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "TX",
+  "profession": "psychology",
+  "board_name": "Texas State Board of Examiners of Psychologists (Texas Behavioral Health Executive Council)",
+  "lookup_url": "https://vo.licensing.hpc.texas.gov/datamart/selSearchType.do",
+  "credential_titles": "Licensed Psychologist; Licensed Psychological Associate",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "TX",
+  "profession": "social_work",
+  "board_name": "Texas State Board of Social Worker Examiners (Texas Behavioral Health Executive Council)",
+  "lookup_url": "https://vo.licensing.hpc.texas.gov/datamart/selSearchType.do",
+  "credential_titles": "LCSW; LCSW-S; LMSW; LMSW-AP; LBSW",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "US",
+  "profession": "all",
+  "board_name": "CMS NPPES NPI Registry (National Plan and Provider Enumeration System)",
+  "lookup_url": "https://npiregistry.cms.hhs.gov/",
+  "credential_titles": "None issued. Shows the 10-digit NPI, name, taxonomy (e.g. 103T00000X Psychologist, 101YP2500X Professional Counselor, 106H00000X Marriage and Family Therapist, 1041C0700X Clinical Social Worker), practice address and the license numbers the provider self-reports",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "US",
+  "profession": "counseling",
+  "board_name": "NBCC (National Board for Certified Counselors): Counselor Verify",
+  "lookup_url": "https://www.nbcc.org/search/counselorverify",
+  "credential_titles": "NCC (National Certified Counselor) and NBCC specialty certifications (e.g. CCMHC, MAC). Not state licenses",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "US",
+  "profession": "mft",
+  "board_name": "AMFTRB (Association of Marital and Family Therapy Regulatory Boards)",
+  "lookup_url": "https://amftrb.org/#board",
+  "credential_titles": "None issued (AMFTRB administers the national MFT exam; boards issue LMFT etc.)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "US",
+  "profession": "mft",
+  "board_name": "AAMFT (American Association for Marriage and Family Therapy): Find a Therapist",
+  "lookup_url": "https://www.aamft.org/web/web/About-Marriage---Family-Therapy/Find-A-Therapist.aspx",
+  "credential_titles": "None (membership association; AAMFT Approved Supervisor is a designation, not a license)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "US",
+  "profession": "psychology",
+  "board_name": "ASPPB (Association of State and Provincial Psychology Boards): \"Verify a License\" board directory",
+  "lookup_url": "https://asppb.net/contact-licensing-board-college-asppb/",
+  "credential_titles": "None issued by this page. ASPPB issues E.Passport, IPC (Interjurisdictional Practice Certificate) and the Credentials Bank, not licenses",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "US",
+  "profession": "psychology",
+  "board_name": "PSYPACT Commission (Psychology Interjurisdictional Compact): PSYPACT Verification",
+  "lookup_url": "https://www.verifypsypact.org/",
+  "credential_titles": "APIT (Authority to Practice Interjurisdictional Telepsychology); TAP (Temporary Authorization to Practice); digital badges also at authorizations.psypact.gov",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "US",
+  "profession": "social_work",
+  "board_name": "ASWB (Association of Social Work Boards): \"Look up a license\" board directory",
+  "lookup_url": "https://www.aswb.org/licenses/protecting-the-public/look-up-license/",
+  "credential_titles": "None issued (ASWB runs the exams and the Registry; boards issue LCSW, LICSW, LMSW etc.)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "UT",
+  "profession": "counseling",
+  "board_name": "Utah Clinical Mental Health Counselor Licensing Board (DOPL)",
+  "lookup_url": "https://secure.utah.gov/llv/search/index.html",
+  "credential_titles": "Clinical Mental Health Counselor; Associate Clinical Mental Health Counselor",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "UT",
+  "profession": "mft",
+  "board_name": "Utah Marriage and Family Therapist Licensing Board (DOPL)",
+  "lookup_url": "https://secure.utah.gov/llv/search/index.html",
+  "credential_titles": "Marriage & Family Therapist; Associate Marriage & Family Therapist",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "UT",
+  "profession": "psychology",
+  "board_name": "Utah Psychologist Licensing Board (Division of Professional Licensing, DOPL)",
+  "lookup_url": "https://secure.utah.gov/llv/search/index.html",
+  "credential_titles": "Psychologist; Psychology Resident; Certified Prescribing Psychologist; Provisional Prescribing Psychologist",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "UT",
+  "profession": "social_work",
+  "board_name": "Utah Social Worker Licensing Board (DOPL)",
+  "lookup_url": "https://secure.utah.gov/llv/search/index.html",
+  "credential_titles": "Licensed Clinical Social Worker; Certified Social Worker; Social Service Worker",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "VA",
+  "profession": "counseling",
+  "board_name": "Virginia Board of Counseling (Department of Health Professions)",
+  "lookup_url": "https://dhp.virginiainteractive.org/Lookup/Index",
+  "credential_titles": "LPC; Resident in Counseling",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "VA",
+  "profession": "mft",
+  "board_name": "Virginia Board of Counseling (Department of Health Professions)",
+  "lookup_url": "https://dhp.virginiainteractive.org/Lookup/Index",
+  "credential_titles": "LMFT; Resident in Marriage and Family Therapy",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "VA",
+  "profession": "psychology",
+  "board_name": "Virginia Board of Psychology (Department of Health Professions)",
+  "lookup_url": "https://dhp.virginiainteractive.org/Lookup/Index",
+  "credential_titles": "Clinical Psychologist; Applied Psychologist; School Psychologist; School Psychologist-Limited; Licensed Psychological Practitioner",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "VA",
+  "profession": "social_work",
+  "board_name": "Virginia Board of Social Work (Department of Health Professions)",
+  "lookup_url": "https://dhp.virginiainteractive.org/Lookup/Index",
+  "credential_titles": "LCSW; LMSW; LBSW",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "VT",
+  "profession": "counseling",
+  "board_name": "Vermont Office of Professional Regulation, Allied Mental Health (board model)",
+  "lookup_url": "https://secure.professionals.vermont.gov/prweb/PRServletCustom/V9csDxL3sXkkjMC_FR2HrA%5B%5B*/!STANDARD?UserIdentifier=LicenseLookupGuestUser",
+  "credential_titles": "Licensed Clinical Mental Health Counselor (LCMHC)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "VT",
+  "profession": "mft",
+  "board_name": "Vermont Office of Professional Regulation, Allied Mental Health (board model)",
+  "lookup_url": "https://secure.professionals.vermont.gov/prweb/PRServletCustom/V9csDxL3sXkkjMC_FR2HrA%5B%5B*/!STANDARD?UserIdentifier=LicenseLookupGuestUser",
+  "credential_titles": "Licensed Marriage & Family Therapist (LMFT)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "VT",
+  "profession": "psychology",
+  "board_name": "Vermont Board of Psychological Examiners (Office of Professional Regulation)",
+  "lookup_url": "https://secure.professionals.vermont.gov/prweb/PRServletCustom/V9csDxL3sXkkjMC_FR2HrA%5B%5B*/!STANDARD?UserIdentifier=LicenseLookupGuestUser",
+  "credential_titles": "Psychologist-Doctorate; Psychologist-Master",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "VT",
+  "profession": "social_work",
+  "board_name": "Vermont Office of Professional Regulation, Social Workers (advisor model)",
+  "lookup_url": "https://secure.professionals.vermont.gov/prweb/PRServletCustom/V9csDxL3sXkkjMC_FR2HrA%5B%5B*/!STANDARD?UserIdentifier=LicenseLookupGuestUser",
+  "credential_titles": "Licensed Independent Clinical Social Worker (LICSW); Master's Social Worker (LMSW)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "WA",
+  "profession": "counseling",
+  "board_name": "Washington Mental Health Counselors, Marriage and Family Therapists, and Social Workers Advisory Committee (Department of Health)",
+  "lookup_url": "https://wahelms.my.site.com/s/license-search",
+  "credential_titles": "LMHC; LMHC Associate",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "WA",
+  "profession": "mft",
+  "board_name": "Washington Mental Health Counselors, Marriage and Family Therapists, and Social Workers Advisory Committee (Department of Health)",
+  "lookup_url": "https://wahelms.my.site.com/s/license-search",
+  "credential_titles": "LMFT; LMFT Associate",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "WA",
+  "profession": "psychology",
+  "board_name": "Washington Examining Board of Psychology (Department of Health)",
+  "lookup_url": "https://wahelms.my.site.com/s/license-search",
+  "credential_titles": "Psychologist",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "WA",
+  "profession": "social_work",
+  "board_name": "Washington Mental Health Counselors, Marriage and Family Therapists, and Social Workers Advisory Committee (Department of Health)",
+  "lookup_url": "https://wahelms.my.site.com/s/license-search",
+  "credential_titles": "LICSW; LASW; Social Worker Associate licenses",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "WI",
+  "profession": "counseling",
+  "board_name": "Wisconsin Marriage and Family Therapy, Professional Counseling, and Social Work Examining Board, Professional Counselor Section (DSPS)",
+  "lookup_url": "https://license.wi.gov/s/license-lookup",
+  "credential_titles": "Licensed Professional Counselor (LPC); Professional Counselor Training License",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "WI",
+  "profession": "mft",
+  "board_name": "Wisconsin Marriage and Family Therapy, Professional Counseling, and Social Work Examining Board, Marriage and Family Therapist Section (DSPS)",
+  "lookup_url": "https://license.wi.gov/s/license-lookup",
+  "credential_titles": "Marriage and Family Therapist (MFT); MFT Training License",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "WI",
+  "profession": "psychology",
+  "board_name": "Wisconsin Psychology Examining Board (Department of Safety and Professional Services)",
+  "lookup_url": "https://license.wi.gov/s/license-lookup",
+  "credential_titles": "Psychologist",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "WI",
+  "profession": "social_work",
+  "board_name": "Wisconsin Marriage and Family Therapy, Professional Counseling, and Social Work Examining Board, Social Worker Section (DSPS)",
+  "lookup_url": "https://license.wi.gov/s/license-lookup",
+  "credential_titles": "Licensed Clinical Social Worker (LCSW); Independent Social Worker (ISW); Advanced Practice Social Worker (APSW); Social Worker (SW); Social Worker Training Certificate",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "WV",
+  "profession": "counseling",
+  "board_name": "West Virginia Board of Examiners in Counseling (WVBEC)",
+  "lookup_url": "https://wvbec.certemy.com/public-registry/789a3bf9-db9c-4cb7-9a88-2dbb2745460c",
+  "credential_titles": "LPC; Provisionally Licensed Counselor",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "WV",
+  "profession": "mft",
+  "board_name": "West Virginia Board of Examiners in Counseling (WVBEC)",
+  "lookup_url": "https://wvbec.certemy.com/public-registry/789a3bf9-db9c-4cb7-9a88-2dbb2745460c",
+  "credential_titles": "LMFT; Provisional LMFT",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "WV",
+  "profession": "psychology",
+  "board_name": "WV Board of Examiners of Psychologists",
+  "lookup_url": "https://psychbd.wv.gov/license-information/license-search",
+  "credential_titles": "Psychologist (Psychology License); School Psychologist (School Psychology License)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "WV",
+  "profession": "social_work",
+  "board_name": "West Virginia Board of Social Work",
+  "lookup_url": "https://wvsocialworkboard.org/Licensure/License-Verification",
+  "credential_titles": "LICSW (Level D); LCSW (Level C); LGSW (Level B); LSW (Level A)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "WY",
+  "profession": "counseling",
+  "board_name": "Wyoming Mental Health Professions Licensing Board",
+  "lookup_url": "https://mentalhealth.wyo.gov/public/license-verification",
+  "credential_titles": "LPC; PPC (Provisional Professional Counselor)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "WY",
+  "profession": "mft",
+  "board_name": "Wyoming Mental Health Professions Licensing Board",
+  "lookup_url": "https://mentalhealth.wyo.gov/public/license-verification",
+  "credential_titles": "LMFT; PMFT (Provisional Marriage and Family Therapist)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "WY",
+  "profession": "psychology",
+  "board_name": "Wyoming Board of Psychology",
+  "lookup_url": "https://psychology.wyo.gov/public/lookup",
+  "credential_titles": "Psychologist; Assistant (per board Forms page)",
+  "checked": "2026-11-18"
+ },
+ {
+  "state": "WY",
+  "profession": "social_work",
+  "board_name": "Wyoming Mental Health Professions Licensing Board",
+  "lookup_url": "https://mentalhealth.wyo.gov/public/license-verification",
+  "credential_titles": "LCSW; PCSW (Provisional Clinical Social Worker); CSW (Certified Social Worker)",
+  "checked": "2026-11-18"
+ }
+]
